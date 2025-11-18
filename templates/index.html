@@ -1,0 +1,27 @@
+<html>
+   <head>
+      <title>Index Page</title>
+      <link rel="stylesheet" href="/static/css/style.css" />
+   </head>
+   <body>
+      <h1>Welcome to the Index Page</h1>
+      <!-- <p><a href="/login">Go to Login Page</a></p> -->
+      <form action="{{ url_for('login') }}" method="get">
+        <button type="submit">Go to Login</button>
+      </form>
+
+      <div class="flashcard-container">
+         <div class="flashcard-types">
+            <div class="flashcard-login">
+               <a href="{{ url_for('login') }}">LOGIN PAGE</a>
+            </div>
+         </div>
+         <div class="flashcard-types">
+            <div class="flashcard-login">
+               <a href="{{ url_for('login') }}">website 2</a>
+            </div>
+         </div>
+      </div>
+   <script src="/static/js/script.js"></script>
+   </body>
+</html>
